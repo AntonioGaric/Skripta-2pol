@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skripta - Antonio Garić</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+<header>
+  <h1>Skripta - Antonio Garić</h1>
+</header>
+
+
+
+
+<div class="lesson">
+  <h2>Dodavanje CSS-a u HTML</h2>
+  <p><b>Što je CSS?</b><br>
+  CSS služi za oblikovanje HTML elemenata (boje, fontovi, raspored...)</p>
+
+  <p><b>Načini dodavanja:</b></p>
+  <ul>
+    <li>Inline – unutar taga pomoću style</li>
+    <li>Internal – u style dijelu</li>
+    <li>External – u posebnoj .css datoteci</li>
+  </ul>
+
+  <div class="note">
+    Preporučuje se koristiti <b>external CSS</b> jer se isti stil može koristiti na više stranica.
+  </div>
+</div>
+
+
+
+
+
+<div class="lesson">
+  <h2>Ključni elementi koje smo učili</h2>
+  <ul>
+    <li><b><html></b> – glavni kontejner za sve HTML elemente</li>
+    <li><b><head></b> – sadrži meta informacije o stranici</li>
+    <li><b><body></b> – sadrži vidljivi sadržaj stranice</li>
+    <li><b>h1 - h6</b> – naslovi različitih veličina</li>
+    <li><b>p</b> – paragrafi teksta</li>
+  </ul>
+
+  <div class="note">
+    <b>Važno:</b> HTML tagovi se uvijek zatvaraju!  
+    Svaki otvoreni tag mora imati svoj zatvoreni tag (osim self-closing tagova poput <br>, <img>).
+  </div>
+
+  <div class="tags">
+    <span>HTML</span>
+    <span>Struktura</span>
+    <span>Osnove</span>
+  </div>
+</div>
+
+
+
+
+<div class="lesson">
+  <h2>CSS Background za Boxove</h2>
+  <p><b>Što je background?</b><br>
+  Svojstvo background određuje boju, gradijent ili sliku unutar elementa.</p>
+
+  <p><b>Primjeri:</b></p>
+  <div class="box-background-container">
+    <div class="box-background-demo">Box 1</div>
+    <div class="box-background-demo gradient-box">Box 2</div>
+    <div class="box-background-demo green-box">Box 3</div>
+    <div class="box-background-demo pattern-box">Box 4</div>
+  </div>
+
+  <div class="note">
+    <b>Napomena:</b> Možeš koristiti jednobojne pozadine, gradijente ili slike kao pozadinu.
+  </div>
+
+  <div class="tags">
+    <span>CSS</span>
+    <span>Background</span>
+    <span>Box</span>
+  </div>
+</div>
+
+
+
+
+<div class="lesson">
+  <h2>CSS Opacity</h2>
+  <p><b>Što je opacity?</b><br>
+  Svojstvo opacity određuje prozirnost elementa. Vrijednosti idu od 
+  0 (potpuno nevidljivo) do 1 (potpuno vidljivo).</p>
+
+  <div class="note">
+    <b>Napomena:</b> Kada koristiš opacity na elementu, 
+    svi njegovi unutarnji elementi (tekst, slike...) također postaju prozirni.  
+    Ako želiš da samo pozadina bude prozirna, koristi rgba() boje.
+  </div>
+
+  <p><b>Primjer razlike:</b></p>
+  <div class="opacity-demo">
+    <div class="opacity-box opacity-red">
+      Tekst
+    </div>
+    <div class="opacity-box opacity-blue">
+      Tekst
+    </div>
+  </div>
+
+  <div class="tags">
+    <span>CSS</span>
+    <span>Opacity</span>
+    <span>Stilovi</span>
+  </div>
+</div>
+<div class="lesson">
+  <h2>HTML Forme</h2>
+
+  <p><b>Što su forme?</b><br>
+  HTML forme služe za unos podataka od strane korisnika (ime, email, poruke...).</p>
+
+  <p><b>Najčešći elementi formi:</b></p>
+  <ul>
+    <li><b>&lt;form&gt;</b> – glavni kontejner forme</li>
+    <li><b>&lt;label&gt;</b> – opis input polja</li>
+    <li><b>&lt;input&gt;</b> – unos podataka</li>
+    <li><b>&lt;textarea&gt;</b> – unos duljeg teksta</li>
+    <li><b>&lt;button&gt;</b> – gumb za slanje</li>
+  </ul>
+
+  <p><b>Primjer forme:</b></p>
+
+  <form class="demo-form">
+    <label for="name">Ime:</label>
+    <input type="text" id="name" placeholder="Unesi ime">
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" placeholder="Unesi email">
+
+    <label for="message">Poruka:</label>
+    <textarea id="message" rows="4" placeholder="Unesi poruku"></textarea>
+
+    <button type="submit">Pošalji</button>
+  </form>
+
+  <div class="note">
+    <b>Napomena:</b> Forme se često povezuju s backendom ili JavaScriptom
+    kako bi se podaci obradili.
+  </div>
+
+  <div class="tags">
+    <span>HTML</span>
+    <span>Forme</span>
+    <span>Input</span>
+  </div>
+</div>
+
+</body>
+</html>
