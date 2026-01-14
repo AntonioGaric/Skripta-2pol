@@ -1,0 +1,1 @@
+# Skripta-2pol
